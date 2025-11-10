@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Landing Page</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        .geometric-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: 0;
+        }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4000ff",
+              "background-light": "#f6f5f8",
+              "background-dark": "#140f23",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-display">
+    <div class="relative flex h-screen min-h-[700px] w-full flex-col bg-background-light dark:bg-[#3F00FF] overflow-hidden">
+        <header class="fixed top-0 left-0 right-0 z-20 flex items-center justify-between whitespace-nowrap px-6 py-4 md:px-10 lg:px-20">
+            <div class="flex items-center gap-4 text-white">
+                <div class="size-6 text-[#90EE90]">
+                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_6_319)">
+                            <path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clippath>
+                        </defs>
+                    </svg>
+                </div>
+                <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Portfolio</h2>
+            </div>
+            <nav id="mobile-menu" class="hidden absolute top-16 left-0 right-0 bg-primary md:relative md:top-0 md:bg-transparent md:flex items-center gap-9">
+                <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="#">Home</a>
+                <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="#work">Work</a>
+                <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="#skills">Skills</a>
+                <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="#contact">Contact</a>
+            </nav>
+            <button class="md:hidden text-white">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </header>
+        <main class="flex flex-1 w-full h-full">
+            <div class="flex flex-col lg:flex-row w-full h-full">
+                <div class="relative w-full lg:w-3/5 h-full flex items-center justify-center p-6 md:p-10 lg:p-20 overflow-hidden">
+                    <div class="geometric-bg"></div>
+                    <div class="relative z-10 flex flex-col gap-8 max-w-2xl text-left">
+                        <div class="flex flex-col gap-4">
+                            <h1 class="text-white text-4xl sm:text-5xl md:text-6xl font-black leading-tight tracking-tighter">
+                                Full-Stack Creative. Web Developer. Graphic Designer.
+                            </h1>
+                            <h2 class="text-white/90 text-base sm:text-lg font-normal leading-relaxed">
+                                I design, build, and deploy impactful digital experiences that blend aesthetic design with robust engineering.
+                            </h2>
+                        </div>
+                        <a href="#work" class="flex items-center justify-center self-start h-12 px-6 rounded-lg bg-[#90EE90] text-[#3F00FF] text-base font-bold leading-normal tracking-wide hover:bg-white transition-colors">
+                            <span class="truncate">View My Projects</span>
+                        </a>
+                        <div class="mt-8 flex flex-col sm:flex-row gap-6">
+                            <div class="flex-1">
+                                <p class="text-white/80 text-sm font-normal leading-normal border-l-2 border-[#90EE90] pl-4">Highly skilled in modern deployment workflows (CI/CD, Vercel/Netlify).</p>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-white/80 text-sm font-normal leading-normal border-l-2 border-[#90EE90] pl-4">Over 10+ years of experience in Graphic Design and Brand Identity.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:flex w-2/5 h-full bg-[#90EE90] items-center justify-center p-10">
+                    <div class="w-full h-full max-w-md max-h-[700px] bg-center bg-no-repeat bg-cover rounded-xl" data-alt="A professional headshot of the designer/developer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBO9LGV5nMNWmEDTH20TesGqQijr8ryNMzP7HpajQrDFFhPWz7a-mXQqNjbbCO32-WaZC5Wec16YNvH6n0Ftl03ePksLuXzLmunY-WAL3QtxHLgo81DSSgT9ZK-jSQIo21jnFS-1lHA3zTGKqZHaISSdMJfpAN8D5nAEQx9VKCpuXRQTJZkLpJ_N62FEecyioz_NEJytOSTGlJWOfhPcCYXYvwwZ5hqxjx2c4t8C_-IUDgaYDfdir9P09Fv9pKizgannNxY4jMnhEqD");'></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <section id="work">
+        <div class="relative flex h-auto min-h-screen w-full flex-col bg-primary dark group/design-root overflow-x-hidden">
+            <div class="layout-container flex h-full grow flex-col">
+                <div class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+                    <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+                        <div class="flex flex-col gap-8 py-8 md:py-12">
+                            <h1 class="text-white tracking-tight text-3xl sm:text-4xl font-bold leading-tight px-4 text-center pb-3 pt-6">Selected Projects &amp; Case Studies</h1>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+                                <!-- Project Card 1 -->
+                                <div class="flex flex-col gap-4 p-4 bg-[#1A1A1A] rounded-lg border border-white/10 transition-transform hover:scale-[1.02]">
+                                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-md" data-alt="Screenshot of a financial dashboard application" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvi5z2bC-mHa3hSiGCbcExeIfFpHh9ha5M-gfsPFyG7i-Ho43Hov7ioQtWNtvGFZXNsY4232_v-eo4eXYRZiHCxTQZXvpHWW9PxnidsOs8F9rO4u_Cr22UVVpCe0uKazP-OhgDHp-Qn0QhPCFpw1XLCJYAljFdQ-WguIereR8ETZfNIGIkEFDCMDIyVvsKNl4pyYC4bUs_qg3FI1dq1qigDANTe9kx1dfVNxumkN8innJmvwADIT2YeQcJsco2U67uSe_8B4BkFVzD");'></div>
+                                    <div class="flex flex-col gap-3">
+                                        <h3 class="text-white text-xl font-bold leading-tight">Fintech Dashboard</h3>
+                                        <div class="flex gap-2 flex-wrap">
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#WebDev</p>
+                                            </div>
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#UI/UX</p>
+                                            </div>
+                                        </div>
+                                        <a class="inline-flex items-center gap-2 text-accent text-sm font-medium leading-normal transition-opacity hover:opacity-80" href="case-study-placeholder.html">View Case Study <span class="material-symbols-outlined !text-base">arrow_forward</span></a>
+                                    </div>
+                                </div>
+                                <!-- Project Card 2 -->
+                                <div class="flex flex-col gap-4 p-4 bg-[#1A1A1A] rounded-lg border border-white/10 transition-transform hover:scale-[1.02]">
+                                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-md" data-alt="Mobile application showing a travel booking interface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpweIuie8P4MPu4jJk-8y0CaPLA6FbrdSXilAQOFYx_JJ1KA7PDBvO9RXoHoNGo9MD6J5HvZ_nziU3NxTJyxLrSO8HrYziaeKBTXgujgfPSCk7uWhZam6LN_c7R_anaSL9qJ0pUHaUWVK0HqezcE0N9palPH5Y54PC0WX8VMZpvF9cgyMviBb9C9jiISbcO-Ko-6MayWvV5Zn5eIROCs1QQg1QdwcolL3NXwfqik2SaTvES6ikJ4wZVRA1d8vaQ9pyYwa1BwTpjkfr");'></div>
+                                    <div class="flex flex-col gap-3">
+                                        <h3 class="text-white text-xl font-bold leading-tight">E-commerce Platform</h3>
+                                        <div class="flex gap-2 flex-wrap">
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#WebDev</p>
+                                            </div>
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#Deployment</p>
+                                            </div>
+                                        </div>
+                                        <a class="inline-flex items-center gap-2 text-accent text-sm font-medium leading-normal transition-opacity hover:opacity-80" href="case-study-placeholder.html">View Case Study <span class="material-symbols-outlined !text-base">arrow_forward</span></a>
+                                    </div>
+                                </div>
+                                <!-- Project Card 3 -->
+                                <div class="flex flex-col gap-4 p-4 bg-[#1A1A1A] rounded-lg border border-white/10 transition-transform hover:scale-[1.02]">
+                                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-md" data-alt="Abstract graphic design with colorful shapes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRYFJ5cjmPY4FXKFURKYG26TCociojtfw1ElInRudR58P0dAg_0UUVwCEXN04n6Z8jvT7Wzu8-yI18io4AQXFmvGYd1rz_9CywwmVuU2XNd_zHas38ZlLXen5x2qNWxEC5UJfwJbqq7f3ez1eEpJnSEbSqzc0YOxq0Q04pTFKtChjlQTu8rfoi8KLfToYivCRdTXUPQLJHdWaI7SAOgiTt7V56MGxRiLfTt2YpxR5f-YORDaJri_rWm8Qb1k9X7-qHpv-MKoPunDCt");'></div>
+                                    <div class="flex flex-col gap-3">
+                                        <h3 class="text-white text-xl font-bold leading-tight">Branding Identity</h3>
+                                        <div class="flex gap-2 flex-wrap">
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#GraphicDesign</p>
+                                            </div>
+                                        </div>
+                                        <a class="inline-flex items-center gap-2 text-accent text-sm font-medium leading-normal transition-opacity hover:opacity-80" href="case-study-placeholder.html">View Case Study <span class="material-symbols-outlined !text-base">arrow_forward</span></a>
+                                    </div>
+                                </div>
+                                <!-- Project Card 4 -->
+                                <div class="flex flex-col gap-4 p-4 bg-[#1A1A1A] rounded-lg border border-white/10 transition-transform hover:scale-[1.02]">
+                                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-md" data-alt="Code on a dark computer screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBat9mm-wnWVVC7wgyk6yWJ9peJrU0d7boPSTTJreYIC8vHDU8D53dU1nL4qmRg_N754KJ_H89395Si3VGpNj44Xb7yS09__JDLXlrU4Ynbw4VAAwEH5lAW-w6Zk0wNyhZ-2TZwqHP1jkG7SOpks9JePjEpugSkVWqzE_T91uq6DxEjV07AIbHBYEfOddMBcq9laSONskoMH9fPyou6sA_1Pf_bIvV1ro6iPerqGeq7u20vMpmWGAZK5ewBMyot6JxppnIix3_ObOZX");'></div>
+                                    <div class="flex flex-col gap-3">
+                                        <h3 class="text-white text-xl font-bold leading-tight">CI/CD Pipeline Automation</h3>
+                                        <div class="flex gap-2 flex-wrap">
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#Deployment</p>
+                                            </div>
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#DevOps</p>
+                                            </div>
+                                        </div>
+                                        <a class="inline-flex items-center gap-2 text-accent text-sm font-medium leading-normal transition-opacity hover:opacity-80" href="case-study-placeholder.html">View Case Study <span class="material-symbols-outlined !text-base">arrow_forward</span></a>
+                                    </div>
+                                </div>
+                                <!-- Project Card 5 -->
+                                <div class="flex flex-col gap-4 p-4 bg-[#1A1A1A] rounded-lg border border-white/10 transition-transform hover:scale-[1.02]">
+                                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-md" data-alt="A person interacting with a mobile app prototype" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLy-IafvvEuTFPkrWSNFY4nyBUrcEkkU1zGqm1u0S33tJuLozTJ60-_kF8eNoIopqrOpQFGeq8B-BlsP19hWByALBEJjgn5EqsdQu0afR7_QRnIMgrcgn-oWPOekUTNWgV5NhIeXMCLryW3DMknqz8rCLLHAgMoYlhlVooCPCjWO-uk23jRruBGdHp8_T5OBg_JXVAugddAp2tqfOoGwcAv68Fvmu9U5fmrno76Ktp4cVDWV0wqVNKInY8txwm6qDB4JSHMMoSXINV");'></div>
+                                    <div class="flex flex-col gap-3">
+                                        <h3 class="text-white text-xl font-bold leading-tight">SaaS Platform UI</h3>
+                                        <div class="flex gap-2 flex-wrap">
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#UI/UX</p>
+                                            </div>
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#WebDev</p>
+                                            </div>
+                                        </div>
+                                        <a class="inline-flex items-center gap-2 text-accent text-sm font-medium leading-normal transition-opacity hover:opacity-80" href="case-study-placeholder.html">View Case Study <span class="material-symbols-outlined !text-base">arrow_forward</span></a>
+                                    </div>
+                                </div>
+                                <!-- Project Card 6 -->
+                                <div class="flex flex-col gap-4 p-4 bg-[#1A1A1A] rounded-lg border border-white/10 transition-transform hover:scale-[1.02]">
+                                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-md" data-alt="Illustration of a server rack for a deployment project" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZQu2ahusUhAMfdO9jc-2bkfk-a7cGuijdOuuSrlMdP-iDCVCLybSN0dfx96f1gNaIAFbypJarvtO4MvUv16a_u1dPIyEY35h38k1pMhNnKo4mkQwVJzCUVZ4tJvhiJWValHMpS8FPZ4zD0tybmHj6EDxOp2WHQzokzY5JBaLCL-2DtqG0ZkaMxQ98T6m8N8K1nVcKtoLeVnaddtiXpE-UHmupsYtFwhr3CgO3wGCacPZW0JpuuDZwf85TLWt_qHsQN52vQKf2Vqu9");'></div>
+                                    <div class="flex flex-col gap-3">
+                                        <h3 class="text-white text-xl font-bold leading-tight">Cloud Infrastructure Setup</h3>
+                                        <div class="flex gap-2 flex-wrap">
+                                            <div class="flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-accent px-3">
+                                                <p class="text-primary text-xs font-bold leading-normal">#Deployment</p>
+                                            </div>
+                                        </div>
+                                        <a class="inline-flex items-center gap-2 text-accent text-sm font-medium leading-normal transition-opacity hover:opacity-80" href="case-study-placeholder.html">View Case Study <span class="material-symbols-outlined !text-base">arrow_forward</span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </main>
+                        <footer class="flex flex-col gap-8 px-5 py-10 text-center border-t border-solid border-white/20 mt-8">
+                            <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+                                <a class="text-white text-base font-normal leading-normal min-w-24 transition-colors hover:text-accent" href="#">Home</a>
+                                <a class="text-white text-base font-normal leading-normal min-w-24 transition-colors hover:text-accent" href="#work">Work</a>
+                                <a class="text-white text-base font-normal leading-normal min-w-24 transition-colors hover:text-accent" href="#skills">Skills</a>
+                                <a class="text-white text-base font-normal leading-normal min-w-24 transition-colors hover:text-accent" href="#contact">Contact</a>
+                            </div>
+                            <div class="flex flex-wrap justify-center gap-6">
+                                <a aria-label="GitHub" class="text-white transition-colors hover:text-accent" href="#">
+                                    <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.165 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.942.359.308.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z" fill-rule="evenodd"></path></svg>
+                                </a>
+                                <a aria-label="LinkedIn" class="text-white transition-colors hover:text-accent" href="#">
+                                    <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+                                a>
+                                <a aria-label="Twitter" class="text-white transition-colors hover:text-accent" href="#">
+                                    <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path></svg>
+                                </a>
+                            </div>
+                            <p class="text-white/70 text-sm font-normal leading-normal">© 2024 Web Developer Name. All Rights Reserved.</p>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="skills" class="bg-background-dark text-white py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-8">Skills</h2>
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-lg text-white/80">Placeholder for skills section. Content to be added later.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-primary text-white py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center mb-8">Contact</h2>
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-lg text-white/80">Placeholder for contact section. Content to be added later.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
