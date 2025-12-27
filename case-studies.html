@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4000ff",
+              "background-light": "#f6f5f8",
+              "background-dark": "#140f23",
+              "accent": "#39FF14",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+        .geometric-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-dark text-white">
+    <header class="fixed top-0 left-0 right-0 z-20 flex items-center justify-between whitespace-nowrap px-6 py-4 md:px-10 lg:px-20">
+        <div class="flex items-center gap-4 text-white">
+            <div class="size-6 text-[#90EE90]">
+                <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_319)">
+                        <path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+                    </defs>
+                </svg>
+            </div>
+            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Portfolio</h2>
+        </div>
+        <nav id="mobile-menu" class="hidden absolute top-16 left-0 right-0 bg-primary md:relative md:top-0 md:bg-transparent md:flex items-center gap-9">
+            <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="index.html">Home</a>
+            <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="index.html#work">Work</a>
+            <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="index.html#skills">Skills</a>
+            <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="index.html#contact">Contact</a>
+        </nav>
+        <button class="md:hidden text-white">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </header>
+
+    <main class="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold text-center mb-16">Case Studies</h1>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Fintech Dashboard Case Study -->
+                <div class="bg-[#1A1A1A] rounded-lg border border-white/10 p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-md mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvi5z2bC-mHa3hSiGCbcExeIfFpHh9ha5M-gfsPFyG7i-Ho43Hov7ioQtWNtvGFZXNsY4232_v-eo4eXYRZiHCxTQZXvpHWW9PxnidsOs8F9rO4u_Cr22UVVpCe0uKazP-OhgDHp-Qn0QhPCFpw1XLCJYAljFdQ-WguIereR8ETZfNIGIkEFDCMDIyVvsKNl4pyYC4bUs_qg3FI1dq1qigDANTe9kx1dfVNxumkN8innJmvwADIT2YeQcJsco2U67uSe_8B4BkFVzD");'></div>
+                    <h3 class="text-xl font-bold mb-2">Fintech Dashboard</h3>
+                    <p class="text-white/80 mb-4">A comprehensive financial dashboard with real-time data visualization and analytics.</p>
+                    <a href="case-study-fintech.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">Read Full Case Study <span class="ml-2">→</span></a>
+                </div>
+                
+                <!-- E-commerce Platform Case Study -->
+                <div class="bg-[#1A1A1A] rounded-lg border border-white/10 p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-md mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpweIuie8P4MPu4jJk-8y0CaPLA6FbrdSXilAQOFYx_JJ1KA7PDBvO9RXoHoNGo9MD6J5HvZ_nziU3NxTJyxLrSO8HrYziaeKBTXgujgfPSCk7uWhZam6LN_c7R_anaSL9qJ0pUHaUWVK0HqezcE0N9palPH5Y54PC0WX8VMZpvF9cgyMviBb9C9jiISbcO-Ko-6MayWvV5Zn5eIROCs1QQg1QdwcolL3NXwfqik2SaTvES6ikJ4wZVRA1d8vaQ9pyYwa1BwTpjkfr");'></div>
+                    <h3 class="text-xl font-bold mb-2">E-commerce Platform</h3>
+                    <p class="text-white/80 mb-4">A scalable e-commerce solution with advanced cart functionality and payment processing.</p>
+                    <a href="case-study-ecommerce.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">Read Full Case Study <span class="ml-2">→</span></a>
+                </div>
+                
+                <!-- Branding Identity Case Study -->
+                <div class="bg-[#1A1A1A] rounded-lg border border-white/10 p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-md mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRYFJ5cjmPY4FXKFURKYG26TCiciojtfw1ElInRudR58P0dAg_0UUVwCEXN04n6Z8jvT7Wzu8-yI18io4AQXFmvGYd1rz_9CywwmVuU2XNd_zHas38ZlLXen5x2qNWxEC5UJfwJbqq7f3ez1eEpJnSEbSqzc0YOxq0Q04pTFKtChjlQTu8rfoi8KLfToYivCRdTXUPQLJHdWaI7SAOgiTt7V56MGxRiLfTt2YpxR5f-YORDaJri_rWm8Qb1k9X7-qHpv-MKoPunDCt");'></div>
+                    <h3 class="text-xl font-bold mb-2">Branding Identity</h3>
+                    <p class="text-white/80 mb-4">Complete brand identity design for a tech startup including logo, color palette, and guidelines.</p>
+                    <a href="case-study-branding.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">Read Full Case Study <span class="ml-2">→</span></a>
+                </div>
+                
+                <!-- CI/CD Pipeline Case Study -->
+                <div class="bg-[#1A1A1A] rounded-lg border border-white/10 p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-md mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBat9mm-wnWVVC7wgyk6yWJ9peJrU0d7boPSTTJreYIC8vHDU8D53dU1nL4qmRg_N754KJ_H89395Si3VGpNj44Xb7yS09__JDLXlrU4Ynbw4VAAwEH5lAW-w6Zk0wNyhZ-2TZwqHP1jkG7SOpks9JePjEpugSkVWqzE_T91uq6DxEjV07AIbHBYEfOddMBcq9laSONskoMH9fPyou6sA_1Pf_bIvV1ro6iPerqGeq7u20vMpmWGAZK5ewBMyot6JxppnIix3_ObOZX");'></div>
+                    <h3 class="text-xl font-bold mb-2">CI/CD Pipeline Automation</h3>
+                    <p class="text-white/80 mb-4">Automated deployment pipeline setup for a high-traffic web application.</p>
+                    <a href="case-study-cicd.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">Read Full Case Study <span class="ml-2">→</span></a>
+                </div>
+                
+                <!-- SaaS Platform Case Study -->
+                <div class="bg-[#1A1A1A] rounded-lg border border-white/10 p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-md mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLy-IafvvEuTFPkrWSNFY4nyBUrcEkkU1zGqm1u0S33tJuLozTJ60-_kF8eNoIopqrOpQFGeq8B-BlsP19hWByALBEJjgn5EqsdQu0afR7_QRnIMgrcgn-oWPOekUTNWgV5NhIeXMCLryW3DMknqz8rCLLHAgMoYlhlVooCPCjWO-uk23jRruBGdHp8_T5OBg_JXVAugddAp2tqfOoGwcAv68Fvmu9U5fmrno76Ktp4cVDWV0wqVNKInY8txwm6qDB4JSHMMoSXINV");'></div>
+                    <h3 class="text-xl font-bold mb-2">SaaS Platform UI</h3>
+                    <p class="text-white/80 mb-4">User interface design and development for a subscription-based software platform.</p>
+                    <a href="case-study-saas.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">Read Full Case Study <span class="ml-2">→</span></a>
+                </div>
+                
+                <!-- Cloud Infrastructure Case Study -->
+                <div class="bg-[#1A1A1A] rounded-lg border border-white/10 p-6 hover:shadow-xl transition-shadow">
+                    <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-md mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZQu2ahusUhAMfdO9jc-2bkfk-a7cGuijdOuuSrlMdP-iDCVCLybSN0dfx96f1gNaIAFbypJarvtO4MvUv16a_u1dPIyEY35h38k1pMhNnKo4mkQwVJzCUVZ4tJvhiJWValHMpS8FPZ4zD0tybmHj6EDxOp2WHQzokzY5JBaLCL-2DtqG0ZkaMxQ98T6m8N8K1nVcKtoLeVnaddtiXpE-UHmupsYtFwhr3CgO3wGCacPZW0JpuuDZwf85TLWt_qHsQN52vQKf2Vqu9");'></div>
+                    <h3 class="text-xl font-bold mb-2">Cloud Infrastructure Setup</h3>
+                    <p class="text-white/80 mb-4">Scalable cloud infrastructure design and implementation for enterprise application.</p>
+                    <a href="case-study-cloud.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">Read Full Case Study <span class="ml-2">→</span></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
