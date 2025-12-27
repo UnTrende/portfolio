@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CI/CD Pipeline Automation Case Study - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4000ff",
+              "background-light": "#f6f5f8",
+              "background-dark": "#140f23",
+              "accent": "#39FF14",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+        .geometric-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-dark text-white">
+    <header class="fixed top-0 left-0 right-0 z-20 flex items-center justify-between whitespace-nowrap px-6 py-4 md:px-10 lg:px-20">
+        <div class="flex items-center gap-4 text-white">
+            <div class="size-6 text-[#90EE90]">
+                <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_319)">
+                        <path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+                    </defs>
+                </svg>
+            </div>
+            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Portfolio</h2>
+        </div>
+        <nav id="mobile-menu" class="hidden absolute top-16 left-0 right-0 bg-primary md:relative md:top-0 md:bg-transparent md:flex items-center gap-9">
+            <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="index.html">Home</a>
+            <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="index.html#work">Work</a>
+            <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="index.html#skills">Skills</a>
+            <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="index.html#contact">Contact</a>
+        </nav>
+        <button class="md:hidden text-white">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </header>
+
+    <main class="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <nav class="mb-8">
+                <a href="case-studies.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">
+                    <span class="mr-2">←</span> Back to Case Studies
+                </a>
+            </nav>
+            
+            <article>
+                <header class="mb-12">
+                    <div class="w-full h-64 bg-center bg-no-repeat bg-cover rounded-xl mb-8" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBat9mm-wnWVVC7wgyk6yWJ9peJrU0d7boPSTTJreYIC8vHDU8D53dU1nL4qmRg_N754KJ_H89395Si3VGpNj44Xb7yS09__JDLXlrU4Ynbw4VAAwEH5lAW-w6Zk0wNyhZ-2TZwqHP1jkG7SOpks9JePjEpugSkVWqzE_T91uq6DxEjV07AIbHBYEfOddMBcq9laSONskoMH9fPyou6sA_1Pf_bIvV1ro6iPerqGeq7u20vMpmWGAZK5ewBMyot6JxppnIix3_ObOZX");'></div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">CI/CD Pipeline Automation</h1>
+                    <div class="flex flex-wrap gap-4 mb-6">
+                        <span class="bg-accent text-primary text-sm font-bold px-3 py-1 rounded-full">#Deployment</span>
+                        <span class="bg-accent text-primary text-sm font-bold px-3 py-1 rounded-full">#DevOps</span>
+                        <span class="bg-accent text-primary text-sm font-bold px-3 py-1 rounded-full">#Automation</span>
+                    </div>
+                    <p class="text-xl text-white/90 max-w-3xl">Automated deployment pipeline setup for a high-traffic web application.</p>
+                </header>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Project Overview</h2>
+                    <p class="mb-4">The CI/CD Pipeline Automation project was initiated to streamline the deployment process for a high-traffic web application. The goal was to reduce deployment time, minimize human errors, and enable faster release cycles while maintaining system stability.</p>
+                    <p>The existing manual deployment process was time-consuming, error-prone, and couldn't keep up with the development team's release schedule. The new pipeline needed to handle multiple environments and provide comprehensive testing and monitoring.</p>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Challenges</h2>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>Complex multi-environment deployment requirements</li>
+                        <li>Ensuring zero-downtime deployments for high-traffic application</li>
+                        <li>Implementing comprehensive testing within the pipeline</li>
+                        <li>Managing secrets and configuration across environments</li>
+                        <li>Rollback mechanisms for failed deployments</li>
+                    </ul>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Solutions</h2>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>Implemented Docker-based containerization for consistency</li>
+                        <li>Designed blue-green deployment strategy for zero-downtime releases</li>
+                        <li>Integrated automated testing at multiple stages of the pipeline</li>
+                        <li>Set up secure secret management using HashiCorp Vault</li>
+                        <li>Created comprehensive monitoring and alerting systems</li>
+                    </ul>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Technologies Used</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">⚙️</div>
+                            <h3 class="font-medium">Jenkins</h3>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">🐳</div>
+                            <h3 class="font-medium">Docker</h3>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">🔄</div>
+                            <h3 class="font-medium">GitLab CI</h3>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">🔒</div>
+                            <h3 class="font-medium">Vault</h3>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Results</h2>
+                    <p class="mb-4">The new CI/CD pipeline significantly improved deployment efficiency and reduced errors. Deployment time was reduced from 2 hours to 15 minutes, and the system achieved 99.9% uptime with faster rollback capabilities.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                        <div class="bg-[#1A1A1A] p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-accent mb-2">92%</h3>
+                            <p>reduction in deployment time</p>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-accent mb-2">95%</h3>
+                            <p>decrease in deployment errors</p>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-accent mb-2">99.9%</h3>
+                            <p>uptime achieved</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <section>
+                    <div class="flex justify-between items-center">
+                        <a href="case-study-branding.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">
+                            <span class="mr-2">←</span> Previous Case Study: Branding Identity
+                        </a>
+                        <a href="case-study-saas.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">
+                            Next Case Study: SaaS Platform UI <span class="ml-2">→</span>
+                        </a>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Platform UI Case Study - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4000ff",
+              "background-light": "#f6f5f8",
+              "background-dark": "#140f23",
+              "accent": "#39FF14",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+        .geometric-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-dark text-white">
+    <header class="fixed top-0 left-0 right-0 z-20 flex items-center justify-between whitespace-nowrap px-6 py-4 md:px-10 lg:px-20">
+        <div class="flex items-center gap-4 text-white">
+            <div class="size-6 text-[#90EE90]">
+                <svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_319)">
+                        <path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+                    </defs>
+                </svg>
+            </div>
+            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Portfolio</h2>
+        </div>
+        <nav id="mobile-menu" class="hidden absolute top-16 left-0 right-0 bg-primary md:relative md:top-0 md:bg-transparent md:flex items-center gap-9">
+            <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="index.html">Home</a>
+            <a class="block text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors px-6 py-2" href="index.html#work">Work</a>
+            <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="index.html#skills">Skills</a>
+            <a class="text-white text-sm font-medium leading-normal hover:text-[#90EE90] transition-colors" href="index.html#contact">Contact</a>
+        </nav>
+        <button class="md:hidden text-white">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </header>
+
+    <main class="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <nav class="mb-8">
+                <a href="case-studies.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">
+                    <span class="mr-2">←</span> Back to Case Studies
+                </a>
+            </nav>
+            
+            <article>
+                <header class="mb-12">
+                    <div class="w-full h-64 bg-center bg-no-repeat bg-cover rounded-xl mb-8" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLy-IafvvEuTFPkrWSNFY4nyBUrcEkkU1zGqm1u0S33tJuLozTJ60-_kF8eNoIopqrOpQFGeq8B-BlsP19hWByALBEJjgn5EqsdQu0afR7_QRnIMgrcgn-oWPOekUTNWgV5NhIeXMCLryW3DMknqz8rCLLHAgMoYlhlVooCPCjWO-uk23jRruBGdHp8_T5OBg_JXVAugddAp2tqfOoGwcAv68Fvmu9U5fmrno76Ktp4cVDWV0wqVNKInY8txwm6qDB4JSHMMoSXINV");'></div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">SaaS Platform UI</h1>
+                    <div class="flex flex-wrap gap-4 mb-6">
+                        <span class="bg-accent text-primary text-sm font-bold px-3 py-1 rounded-full">#UI/UX</span>
+                        <span class="bg-accent text-primary text-sm font-bold px-3 py-1 rounded-full">#WebDev</span>
+                        <span class="bg-accent text-primary text-sm font-bold px-3 py-1 rounded-full">#ProductDesign</span>
+                    </div>
+                    <p class="text-xl text-white/90 max-w-3xl">User interface design and development for a subscription-based software platform.</p>
+                </header>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Project Overview</h2>
+                    <p class="mb-4">The SaaS Platform UI project involved designing and developing a comprehensive user interface for a subscription-based software platform. The goal was to create an intuitive, efficient, and visually appealing interface that would enhance user engagement and retention.</p>
+                    <p>The platform needed to support complex workflows for enterprise users while maintaining simplicity for new users. The design had to accommodate various user roles, permissions, and complex data visualization needs.</p>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Challenges</h2>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>Designing for multiple user roles with different needs</li>
+                        <li>Creating an intuitive interface for complex workflows</li>
+                        <li>Implementing responsive design for various screen sizes</li>
+                        <li>Ensuring accessibility compliance across all components</li>
+                        <li>Optimizing performance for data-heavy interfaces</li>
+                    </ul>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Solutions</h2>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>Conducted user research and created detailed personas</li>
+                        <li>Developed a comprehensive design system with reusable components</li>
+                        <li>Implemented progressive disclosure for complex features</li>
+                        <li>Created accessible components following WCAG guidelines</li>
+                        <li>Optimized rendering with virtualization for large datasets</li>
+                    </ul>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Technologies Used</h2>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">🎨</div>
+                            <h3 class="font-medium">Figma</h3>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">⚛️</div>
+                            <h3 class="font-medium">React</h3>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">🎨</div>
+                            <h3 class="font-medium">Tailwind CSS</h3>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-4 rounded-lg text-center">
+                            <div class="text-2xl mb-2">📊</div>
+                            <h3 class="font-medium">D3.js</h3>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Results</h2>
+                    <p class="mb-4">The new UI significantly improved user engagement and satisfaction. The design system approach enabled faster development of new features and ensured consistency across the platform.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                        <div class="bg-[#1A1A1A] p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-accent mb-2">45%</h3>
+                            <p>increase in user engagement</p>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-accent mb-2">30%</h3>
+                            <p>reduction in support tickets</p>
+                        </div>
+                        <div class="bg-[#1A1A1A] p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-accent mb-2">85%</h3>
+                            <p>user satisfaction rate</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <section>
+                    <div class="flex justify-between items-center">
+                        <a href="case-study-cicd.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">
+                            <span class="mr-2">←</span> Previous Case Study: CI/CD Pipeline
+                        </a>
+                        <a href="case-study-cloud.html" class="text-accent hover:text-[#90EE90] font-medium flex items-center">
+                            Next Case Study: Cloud Infrastructure <span class="ml-2">→</span>
+                        </a>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
